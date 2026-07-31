@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Flower For Sakshi 🌸</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+height:100vh;
+
+overflow:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(180deg,#0b1020,#1b1734,#291d47);
+
+}
+
+.container{
+
+position:relative;
+
+text-align:center;
+
+z-index:2;
+
+}
+
+h1{
+
+color:white;
+
+font-family:'Great Vibes',cursive;
+
+font-size:54px;
+
+margin-bottom:25px;
+
+text-shadow:0 0 20px rgba(255,255,255,.3);
+
+}
+
+#flower{
+
+position:relative;
+
+width:220px;
+
+height:330px;
+
+margin:auto;
+
+}
+
+.stem{
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+bottom:0;
+
+width:10px;
+
+height:180px;
+
+background:#3fa34d;
+
+border-radius:20px;
+
+}
+
+.leaf{
+
+position:absolute;
+
+width:70px;
+
+height:35px;
+
+background:#4caf50;
+
+border-radius:100px 0;
+
+bottom:120px;
+
+}
+
+.left{
+
+left:35px;
+
+transform:rotate(-35deg);
+
+}
+
+.right{
+
+right:35px;
+
+transform:scaleX(-1) rotate(-35deg);
+
+}
+
+.center{
+
+position:absolute;
+
+width:36px;
+
+height:36px;
+
+background:#ffd54f;
+
+border-radius:50%;
+
+left:50%;
+
+top:78px;
+
+transform:translateX(-50%);
+
+opacity:0;
+
+transition:1s;
+
+z-index:5;
+
+}
+
+.petal{
+
+position:absolute;
+
+width:70px;
+
+height:90px;
+
+background:#ff6fa7;
+
+border-radius:50% 50% 0 50%;
+
+left:50%;
+
+top:70px;
+
+transform-origin:bottom center;
+
+transform:translateX(-50%) scale(.1);
+
+transition:1.8s ease;
+
+box-shadow:0 0 20px rgba(255,105,180,.35);
+
+}
+
+.one{transform:translateX(-50%) rotate(0deg) scale(.1);}
+.two{transform:translateX(-50%) rotate(45deg) scale(.1);}
+.three{transform:translateX(-50%) rotate(90deg) scale(.1);}
+.four{transform:translateX(-50%) rotate(135deg) scale(.1);}
+.five{transform:translateX(-50%) rotate(180deg) scale(.1);}
+.six{transform:translateX(-50%) rotate(225deg) scale(.1);}
+.seven{transform:translateX(-50%) rotate(270deg) scale(.1);}
+.eight{transform:translateX(-50%) rotate(315deg) scale(.1);}
+  .bloom .one{
+transform:translateX(-50%) rotate(0deg) translateY(-55px) scale(1);
+}
+
+.bloom .two{
+transform:translateX(-50%) rotate(45deg) translateY(-55px) scale(1);
+}
+
+.bloom .three{
+transform:translateX(-50%) rotate(90deg) translateY(-55px) scale(1);
+}
+
+.bloom .four{
+transform:translateX(-50%) rotate(135deg) translateY(-55px) scale(1);
+}
+
+.bloom .five{
+transform:translateX(-50%) rotate(180deg) translateY(-55px) scale(1);
+}
+
+.bloom .six{
+transform:translateX(-50%) rotate(225deg) translateY(-55px) scale(1);
+}
+
+.bloom .seven{
+transform:translateX(-50%) rotate(270deg) translateY(-55px) scale(1);
+}
+
+.bloom .eight{
+transform:translateX(-50%) rotate(315deg) translateY(-55px) scale(1);
+}
+
+.bloom .center{
+opacity:1;
+transform:translateX(-50%) scale(1.1);
+}
+
+button{
+
+margin-top:30px;
+
+padding:15px 34px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff5e9c;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+box-shadow:0 10px 30px rgba(255,94,156,.4);
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+#message{
+
+margin-top:35px;
+
+max-width:360px;
+
+padding:25px;
+
+border-radius:22px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(15px);
+
+color:white;
+
+display:none;
+
+animation:fade .8s;
+
+}
+
+#message h2{
+
+margin-bottom:15px;
+
+font-family:'Great Vibes',cursive;
+
+font-size:42px;
+
+}
+
+#again{
+
+display:none;
+
+margin:auto;
+
+margin-top:20px;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes sway{
+
+0%{transform:rotate(-2deg);}
+
+50%{transform:rotate(2deg);}
+
+100%{transform:rotate(-2deg);}
+
+}
+
+#flower{
+
+animation:sway 4s ease-in-out infinite;
+
+}
+
+</style>
